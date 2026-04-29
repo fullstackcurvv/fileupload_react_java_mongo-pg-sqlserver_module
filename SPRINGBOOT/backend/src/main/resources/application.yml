@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+spring:
+  profiles:
+    active: postgresql
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 1000MB
+
+file:
+  upload-dir: ./uploads
+
+app:
+  cors:
+    allowed-origin: http://localhost:5173
+  rate-limit:
+    upload:
+      max-requests: 20
+      window-minutes: 15
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
