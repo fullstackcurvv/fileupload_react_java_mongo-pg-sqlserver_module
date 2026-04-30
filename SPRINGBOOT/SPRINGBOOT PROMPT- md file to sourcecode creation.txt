@@ -1,0 +1,103 @@
+--------------------------MERN MD File to Java SpringBoot md file creation----------------------------------
+PROMPT:
+-------------------
+Task: Create a complete "Claude Cowork style" markdown (.md) system design for a file upload module (frontend + backend + database adapters), based on existing architecture documentation.
+Context:
+- Target project path:
+  C:\Users\asus\CLAUDE COWORK\MODULE\File Upload\SPRINGBOOT\
+- Source architecture:
+  C:\Users\asus\CLAUDE COWORK\MODULE\File Upload\MERN\.claude\*.md
+- Backend: Java Spring Boot + Hibernate (clean architecture)
+- Frontend: React JS
+- Database: Adapter-based (SQL Server / PostgreSQL / MongoDB)
+Source of Truth:
+- Load and use `.claude/*.md` as project memory:
+  - Architecture layers
+  - API contracts
+  - Database adapter patterns
+Additional references:
+- [README.md](http://README.md)
+- [SECURITY.md](http://SECURITY.md)
+- file_upload.jpg (UI/flow reference if useful)
+STRICT Constraints:
+- DO NOT write any code
+- DO NOT generate pseudo-code
+- ONLY produce markdown (.md) files
+- Follow `C:\Users\asus\CLAUDE COWORK\MODULE\File Upload\MERN\.claude\*.md` exactly (no new architecture invention)
+Objective:
+Design the full system in documentation form, not implementation.
+Workflow:
+1. Read `C:\Users\asus\CLAUDE COWORK\MODULE\File Upload\MERN\.claude\*.md` and extract:
+   - Clean architecture layers
+   - API contracts (routes, payloads, responses)
+   - Database adapter strategy
+2. Map architecture from MERN → Spring Boot:
+   - Controllers → REST controllers
+   - Use cases → services
+   - Repositories → adapter interfaces
+3. Define system design for:
+   - Backend (Spring Boot clean architecture)
+   - Frontend (React file upload flow)
+   - Database adapters (SQLServer/Postgres/Mongo with config switching)
+4. Document relationships and data flow end-to-end
+Subagent usage:
+- Use "backend-analyzer" to extract architecture
+- Use "architecture-mapper" to translate MERN → Spring Boot
+- Use "doc-writer" to structure markdown outputs
+Output (MANDATORY - markdown files only):
+- [architecture.md](http://architecture.md) → overall system design
+- [backend.md](http://backend.md) → Spring Boot layers and responsibilities
+- [frontend.md](http://frontend.md) → React flow and API interaction
+- [api-contracts.md](http://api-contracts.md) → endpoints, payloads, responses
+- [db-adapters.md](http://db-adapters.md) → adapter pattern + configuration switching
+- [data-flow.md](http://data-flow.md) → upload lifecycle (frontend → backend → DB)
+Verification:
+- API contracts match source `C:\Users\asus\CLAUDE COWORK\MODULE\File Upload\MERN\.claude\*.md`
+- Database is clearly adapter-based and configurable
+- Clean architecture boundaries are preserved
+- Documentation is consistent and complete for implementation
+Output Format:
+- Multiple well-structured `.md` files
+- Clear headings, diagrams (text-based), and sections
+- No code blocks except for structural explanation (no real code)
+
+----------------------------JAVA SPRINGBOOT MD File to JAVA SPRINGBOOT SRC----------------------------------
+
+Task: Build a complete full-stack file upload system (frontend + backend + database adapters) strictly based on the provided markdown architecture files.
+Context:
+- Project path:
+  C:\Users\asus\CLAUDE COWORK\MODULE\File Upload\SPRINGBOOT\
+- Input files (SOURCE OF TRUTH):
+  - [architecture.md](http://architecture.md)
+  - [backend.md](http://backend.md)
+  - [frontend.md](http://frontend.md)
+  - [api-contracts.md](http://api-contracts.md)
+  - [db-adapters.md](http://db-adapters.md)
+  - [data-flow.md](http://data-flow.md)
+Instructions:
+1. Read ALL provided .md files and extract:
+   - Clean architecture layers (controller, service, repository, adapters)
+   - API contracts (endpoints, payloads, responses) :contentReference[oaicite:1]{index=1}
+   - Database adapter pattern and profile-based switching :contentReference[oaicite:2]{index=2}
+   - Frontend flow and API interaction :contentReference[oaicite:3]{index=3}
+2. Implement full system using defined stack:
+   - Frontend: React (as per [frontend.md](http://frontend.md))
+   - Backend: Java Spring Boot + Hibernate (as per [architecture.md](http://architecture.md), [backend.md](http://backend.md)) :contentReference[oaicite:4]{index=4}
+   - Database: Adapter-based (MongoDB / PostgreSQL / SQL Server)
+3. Ensure:
+   - API contracts are preserved EXACTLY (no changes)
+   - Clean architecture boundaries are followed
+   - Database switching works via configuration (Spring profiles)
+4. Follow data flow exactly from request → service → adapter → DB → response :contentReference[oaicite:5]{index=5}
+Constraints:
+- Do not invent new architecture or APIs
+- Follow .md files strictly
+- Keep implementation minimal and aligned with documentation
+Verification:
+- File upload works end-to-end
+- All endpoints match API contracts
+- Switching DB profile changes persistence without code changes
+- Frontend works with backend without modification
+Output:
+- Complete working full-stack project (frontend + backend + DB adapters)
+- Code aligned 1:1 with provided markdown architecture
