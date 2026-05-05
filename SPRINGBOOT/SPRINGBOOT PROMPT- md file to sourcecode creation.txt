@@ -1,3 +1,6 @@
+-------------spring-boot run from vs-code terminal----------------------------------
+mvn spring-boot:run
+
 --------------------------MERN MD File to Java SpringBoot md file creation----------------------------------
 PROMPT:
 -------------------
